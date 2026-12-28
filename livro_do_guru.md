@@ -42,3 +42,4 @@ Ainda que não mantenha alguns pensamentos que escrevi por aqui, acho interessan
 - [Qual é o próximo passo?](2026/02/11/o-proximo-passo)
 - [Eu Também Estou Perdido](2026/08/11/eu-tambem-estou-perdido)
 - [Sai a Esperança. Entra o Ódio](2026/10/07/sai-esperanca-entra-odio.md)
+- [Enfim, 2026 acabou! E estou feliz com isso](2026/12/28/enfim-2026-acabou.md)
